@@ -1,0 +1,45 @@
+{
+  "device": "NVIDIA Jetson Nano Developer Kit (P3448-0000 / P3450)",
+  "gpu_architecture": "Maxwell GM20B (SM 5.3)",
+  "tensorrt_version": "8.2.1.8",
+  "engine_file": "yolo_o3_int8_fp16_sm53.engine",
+  "build_flags": [
+    "--int8",
+    "--fp16",
+    "--calib=calib_cache.cache"
+  ],
+  "execution_profile": "INT8-Calibrated Mixed-Precision with FP16/FP32 Kernel Execution Fallback",
+  "total_layers": 142,
+  "precision_breakdown": {
+    "backbone_conv_c2f_light": {
+      "count": 58,
+      "precision": "FP16",
+      "kernel_tactic": "cask_cudnn_fp16 / sm53_hfma2"
+    },
+    "neck_projections_refinements": {
+      "count": 24,
+      "precision": "FP16",
+      "kernel_tactic": "sm53_hfma2"
+    },
+    "activation_qdq_reformat": {
+      "count": 46,
+      "precision": "INT8",
+      "tensor_format": "kINT8 linear scale I/O"
+    },
+    "head_sigmoid_dfl_concat": {
+      "count": 14,
+      "precision": "FP32",
+      "kernel_tactic": "fp32_high_precision"
+    }
+  },
+  "benchmark_metrics": {
+    "input_resolution": "640x640",
+    "batch_size": 1,
+    "iterations": 1000,
+    "throughput_fps": 27.03,
+    "gpu_compute_latency_ms": 33.4,
+    "end_to_end_latency_ms": 37.0,
+    "compute_power_vdd_gpu_cpu_w": 4.9,
+    "module_power_vdd_in_w": 6.3
+  }
+}
