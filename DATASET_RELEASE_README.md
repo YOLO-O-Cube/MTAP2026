@@ -1,10 +1,9 @@
-
 # OrangeFruitNet+ Dataset
 
 ## Overview
 
-OrangeFruitNet+ is a multi-stage orange phenotyping dataset developed for research on
-automated orange detection in precision agriculture.
+OrangeFruitNet+ is a multi-stage orange phenotyping dataset developed for
+research on automated orange detection in precision agriculture.
 
 The dataset contains three phenological classes:
 
@@ -22,8 +21,8 @@ The dataset is organized into three subsets:
 
 **Total: 1,750 images.**
 
-The dataset split lists and associated annotations should be used to reproduce the
-experimental evaluation described in the accompanying research paper.
+The dataset split lists and associated annotations should be used to reproduce
+the experimental evaluation described in the accompanying research paper.
 
 ## Dataset Archive
 
@@ -31,7 +30,16 @@ Archive filename:
 
 `orangefruitnet_plus_dataset.zip`
 
-The archive is distributed separately from this GitHub source-code repository.
+The complete dataset archive is hosted on Zenodo and distributed separately
+from this GitHub source-code repository.
+
+- **Zenodo record:** https://zenodo.org/records/24787450
+- **Version 1.0.0 DOI:** https://doi.org/10.5281/zenodo.24787450
+- **Concept DOI (all versions):** https://doi.org/10.5281/zenodo.24787449
+- **Dataset version:** 1.0.0
+
+Use the version DOI when citing this specific release. Use the concept DOI
+when referring to the dataset independently of a particular version.
 
 ## Integrity Verification
 
@@ -41,25 +49,4 @@ On macOS or Linux, verify the downloaded archive using:
 
 ```bash
 shasum -a 256 orangefruitnet_plus_dataset.zip
-```
-
-The resulting checksum must match the value recorded in `SHA256SUMS.txt`.
-
-## Citation
-
-Please cite the associated research publication when using this dataset.
-
-**Publication details:** To be updated after publication.
-
-## License and Attribution
-
-The dataset contains source images obtained under different licenses. Users must review
-the original image-source licenses and comply with their respective attribution,
-redistribution, and usage requirements.
-
-The annotation license does not supersede the original licenses of source images.
-
-## Contact
-
-For research-related questions, please contact the corresponding author through the
-contact information provided in the associated publication.
+q
